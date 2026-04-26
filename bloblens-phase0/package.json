@@ -1,0 +1,13 @@
+{
+  "name": "bloblens-phase0",
+  "version": "0.1.0",
+  "description": "Phase 0 validation script — EL/CL data source comparison for BlobLens",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.0.0"
+  }
+}
